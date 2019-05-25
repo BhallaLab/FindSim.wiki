@@ -1,20 +1,14 @@
-Documentation for FindSim
-
-FindSim: A Framework for Integrating Neuronal Data and Signaling Models
-
-[<span class="underline">http://findsim.ncbs.res.in/</span>](http://findsim.ncbs.res.in/)
-
 **Welcome to FindSim**
 
 FindSim project involves following broad sections:
 
-**A: SANKET**
+## FindSimWeb
 
-**FindSimWeb**, Open Neuronal Signaling Consortium seeks to develop
+Open Neuronal Signaling Consortium seeks to develop
 data-driven, rigorously parameterized models of neuronal signaling
 across scales, in health and disease, and in a range of systems.
 
-## **SANKET** 
+## SANKET
 
 The Signaling And Neurophysiology Knowledge-resource for Experiments and
 Theory (SANKET) seeks to develop data-driven, rigorously parameterized
