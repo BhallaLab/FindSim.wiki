@@ -1,5 +1,3 @@
-**Welcome to FindSim**
-
 FindSim project involves following broad sections:
 
 ## FindSimWeb
