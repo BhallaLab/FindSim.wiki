@@ -1,6 +1,3 @@
-
-## SANKET
-
 The Signaling And Neurophysiology Knowledge-resource for Experiments and
 Theory (SANKET) seeks to develop data-driven, rigorously parameterized
 models of neuronal signaling across scales, in health and disease, and
@@ -11,14 +8,10 @@ The Open Neuronal Signaling Consortium data, models, and tools are open
 so as to serve as a community resource for research, teaching, and
 translation.
 
-![](media/image1.png)
+![Open Neuronal Signaling Consortium](media/image1.png)
 
-**B:**
-**[FindSimInterface](http://findsim.ncbs.res.in/findsiminterface/)**
-**Link:
-[<span class="underline">http://findsim.ncbs.res.in/findsiminterface/</span>](http://findsim.ncbs.res.in/findsiminterface/)
-FindSimInterface**, provides maps models of neural and cellular
-signaling to experimental protocols and readouts. It runs the experiment
+[FindSimInterface](http://findsim.ncbs.res.in/findsiminterface/) provides maps 
+models of neural and cellular signaling to experimental protocols and readouts. It runs the experiment
 on the model, and provides a score that reports how closely the two
 match.
 
@@ -33,7 +26,8 @@ For example:
 
 **User name**: abc
 
-**Password**: your webmail password
+**Password**: yo
+ur webmail password
 
 ![](media/image2.png)
 
@@ -96,8 +90,7 @@ administration theme.
 
 ***Stark 7.61*:** This theme demonstrates Drupal's default HTML markup
 and CSS styles. To learn how to build your own theme and override
-Drupal's default code, see the [<span class="underline">Theming
-Guide</span>](http://drupal.org/theme-guide).
+Drupal's default code, see the [Theming Guide](http://drupal.org/theme-guide).
 
 ***WeebPal Backend 7.61*:** Backend theme from WeebPal
 
@@ -110,9 +103,7 @@ Drupal.info file.
 creating content
 
 Update option shows Last checked: 0 sec ago
-([<span class="underline">Check
-manually</span>](http://findsim.ncbs.res.in/findsiminterface/?q=admin/reports/updates/check&destination=admin/appearance/update));
-All of your projects are up to date.
+([Check manually](http://findsim.ncbs.res.in/findsiminterface/?q=admin/reports/updates/check&destination=admin/appearance/update). All of your projects are up to date.
 
 **Setting**
 
@@ -144,7 +135,9 @@ time a module is updated.
 
 **FindSim Experiments**
 
-![](media/image3.png)**Reports**
+![](media/image3.png)
+
+## Reports
 
 *Available updates*
 
