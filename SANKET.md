@@ -26,8 +26,7 @@ For example:
 
 **User name**: abc
 
-**Password**: yo
-ur webmail password
+**Password**: your  password
 
 ![](media/image2.png)
 
@@ -39,135 +38,6 @@ and its mapping to the simulation, implemented as a findsim files.
 **FindSim:** A Framework for Integrating Neuronal Data and Signaling
 Models
 
-Top menus consists of
-
-**Content**
-
-**Structure**
-
-*Blocks*: Configure what block content appears in your site's sidebars
-and other regions.
-
-*Content types*: Manage content types, including default status, front
-page promotion, comment settings, etc.
-
-*Display Suite*: Manage layouts for entities and configure fields, view
-modes etc.
-
-*Field collections*: Manage fields on field collections.
-
-*Menus*: Add new menus to your site, edit existing menus, and rename and
-reorganize menu links.
-
-*Pages*: Add, edit and remove overridden system pages and user defined
-pages from the system.
-
-*Panels*: Get a bird's eye view of items related to Panels.
-
-*Quicktabs*: Create blocks of tabbed content.
-
-*Views*: Manage customized lists of content.
-
-**Appearance**
-
-Set and configure the default theme for your website. Alternative
-**themes** are available.
-
-**Install new theme**
-
-***Enabled themes***
-
-***Bartik 7.61 (default theme)*:** A flexible, recolorable theme with
-many regions.
-
-***Garland 7.61*:** A multi-column theme which can be configured to
-modify colors and switch between fixed and fluid width layouts.
-
-**NCBS:** *Basic NCBS Theme*
-
-***Seven 7.61*:** A simple one-column, tableless, fluid width
-administration theme.
-
-***Stark 7.61*:** This theme demonstrates Drupal's default HTML markup
-and CSS styles. To learn how to build your own theme and override
-Drupal's default code, see the [Theming Guide](http://drupal.org/theme-guide).
-
-***WeebPal Backend 7.61*:** Backend theme from WeebPal
-
-***Disabled theme*: Profiler 7.x-2.0**
-
-Library library that allows an install profile to be defined as a
-Drupal.info file.
-
-**Administration theme:** Use the administration theme when editing and
-creating content
-
-Update option shows Last checked: 0 sec ago
-([Check manually](http://findsim.ncbs.res.in/findsiminterface/?q=admin/reports/updates/check&destination=admin/appearance/update). All of your projects are up to date.
-
-**Setting**
-
-These options control the default display settings for your entire site,
-across all themes. Unless they have been overridden by a specific theme,
-these settings will be used.
-
-**People**
-
-You can add user
-
-*Permission*: Permissions let you control what users can do and see on
-your site. You can define a specific set of permissions for each role.
-
-***Modules***
-
-*Install New Module*
-
-*Update*
-
-*Uninstall*
-
-Download additional contributed modules to extend Drupal's
-functionality. Regularly review and install available updates to
-maintain a secure and current site. Always run the update script each
-time a module is updated.
-
-**Configuration**
-
-**FindSim Experiments**
-
-![](media/image3.png)
-
-## Reports
-
-*Available updates*
-
-Get a status report about available updates for your installed modules
-and themes.
-
-*Status report*
-
-Get a status report about your site's operation and any detected
-problems.
-
-*Recent log messages*
-
-View events that have recently been logged.
-
-*Field list*
-
-Overview of fields on all entity types.
-
-*Top 'access denied' errors*
-
-View 'access denied' errors (403s).
-
-*Top 'page not found' errors*
-
-View 'page not found' errors (404s).
-
-*Views plugins*
-
-Overview of plugins used in all views.
 
 **ModelList**
 
